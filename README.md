@@ -12,6 +12,18 @@
 
 Digitalise scans printed photographs, colour and black-and-white negatives, slides and film strips with your phone's camera, then repairs colour, dust and scratches on the phone. Your originals are kept untouched. No internet permission.
 
+### Scanning
+
+- **Five formats:** Printed photos, colour and B&W negatives, slides and film strips.
+- **Automatic capture:** Takes the picture when the frame is stable and aligned.
+- **Guides:** Lighting, glare and film tips, step by step.
+
+### Restoring
+
+- **Colour correction:** Automatic, with adjustable strength.
+- **Repair and detail:** Dust, scratches, stains, noise and sharpening.
+- **Originals kept:** Every edit is a recipe; the original can always be exported unchanged.
+
 ## Download the Digitalise APK
 
 - **Official download:** [torusapps.com/digitalise](https://torusapps.com/digitalise/), with the app's screens, release notes and privacy X-ray.
