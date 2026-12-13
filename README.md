@@ -1,9 +1,32 @@
-# Digitalise
+<p align="center"><img src="screens/digitalise-icon.svg" width="96" height="96" alt="Digitalise icon"></p>
 
-Digitalise for Android.
+<h1 align="center">Digitalise</h1>
 
-**Download and details:** https://torusapps.com/digitalise/
+<p align="center"><b>Scan and restore old photos, negatives and slides.</b><br>A free Android app. No adverts, no tracking, no internet access.</p>
 
-This repository holds the release files. The source code is private.
+<p align="center"><a href="https://torusapps.com/digitalise/"><b>Download Digitalise APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/digitalise/privacy/">Privacy policy</a></p>
 
-Developed by Jonathan Jackson.
+<p align="center"><img src="screens/digitalise-1.webp" width="220" alt="Digitalise screen 1"> <img src="screens/digitalise-2.webp" width="220" alt="Digitalise screen 2"> <img src="screens/digitalise-3.webp" width="220" alt="Digitalise screen 3"></p>
+
+## About Digitalise
+
+Digitalise scans printed photographs, colour and black-and-white negatives, slides and film strips with your phone's camera, then repairs colour, dust and scratches on the phone. Your originals are kept untouched. No internet permission.
+
+## Download the Digitalise APK
+
+- **Official download:** [torusapps.com/digitalise](https://torusapps.com/digitalise/), with the app's screens, release notes and privacy X-ray.
+- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/digitalise/releases).
+- **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables.
+- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
+
+## Privacy
+
+| Adverts | Trackers | Internet access |
+| :---: | :---: | :---: |
+| None | None | No |
+
+Full details: [privacy policy](https://torusapps.com/digitalise/privacy/) and [terms of use](https://torusapps.com/digitalise/terms/).
+
+---
+
+Digitalise is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
