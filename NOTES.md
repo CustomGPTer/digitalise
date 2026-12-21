@@ -1,6 +1,5 @@
-Digitalise 1.0.6, the first release on TorusApps.com.
+Digitalise 1.0.7.
 
-- About now has Website, Privacy policy and Email, alongside More apps and Check for updates.
-- A smoother start on Android 12 and later, with no blank flash.
+- Detect separate images now looks at the TIFF page you're on, not always page 1, so the frames match the page they're cut from.
 
-Details and downloads: https://torusapps.com/digitalise/
+Installs over the earlier version and keeps everything.
