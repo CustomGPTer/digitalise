@@ -1,5 +1,6 @@
-Digitalise 1.0.7.
+Digitalise 1.0.8
 
-- Detect separate images now looks at the TIFF page you're on, not always page 1, so the frames match the page they're cut from.
+- Now in eleven languages: English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese.
+- Choose yours in Settings, under Language. Digitalise starts in English, and Automatic follows your phone's language.
 
 Installs over the earlier version and keeps everything.
